@@ -429,6 +429,13 @@ void DaikinX10A::convert_one_(Register &def, const uint8_t *data) {
       convertTable300_(data, def.ConversionID, def.asString);
       return;
 
+    case 310:
+      dblData = (double)((data[0] & 0x70) >> 4);  // bits 4-6
+      break;
+    case 311:
+      dblData = (double)(data[0] & 0x07);  // bits 0-2
+      break;
+
     case 312:
       dblData = convertTable312_(data);
       break;
