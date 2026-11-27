@@ -361,7 +361,8 @@ daikin_x10a:
     - { mode: 0, registryID: 0x63, offset: 10, ConversionID: 215, dataSize: 1, dataType: -1, label: "Not in use (0x63 o10)" }
     - { mode: 0, registryID: 0x63, offset: 12, ConversionID: 301, dataSize: 1, dataType: -1, label: "[RT space thermo ON/OFF] (bit1)" }
     - { mode: 0, registryID: 0x63, offset: 12, ConversionID: 300, dataSize: 1, dataType: -1, label: "[RT space thermo ON/OFF] (bit0)" }
-    - { mode: 0, registryID: 0x63, offset: 13, ConversionID: 311, dataSize: 1, dataType: -1, label: "BUH output capacity" }
+    # Decoded capacity code (0-7); physical unit not yet verified.
+    - { mode: 1, registryID: 0x63, offset: 13, ConversionID: 311, dataSize: 1, dataType: -1, accuracy_decimals: 0, label: "BUH output capacity" }
     # Diagnostic byte only: capacity encoding is not yet verified for this model.
     - { mode: 1, registryID: 0x63, offset: 13, ConversionID: 152, dataSize: 1, dataType: -1, label: "BUH Capacity Raw" }
     - { mode: 1, registryID: 0x63, offset: 14, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L1" }
