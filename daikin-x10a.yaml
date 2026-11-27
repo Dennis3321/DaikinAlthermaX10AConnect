@@ -217,14 +217,14 @@ daikin_x10a:
     - { mode: 0, registryID: 0x20, offset: 12, ConversionID: 405, dataSize: 2, dataType: 1, label: "High Pressure(T)" }
     - { mode: 0, registryID: 0x20, offset: 14, ConversionID: 105, dataSize: 2, dataType: 2, label: "Low Pressure" }
     - { mode: 0, registryID: 0x20, offset: 14, ConversionID: 405, dataSize: 2, dataType: 1, label: "Low Pressure(T)" }
-    - { mode: 0, registryID: 0x21, offset: 0, ConversionID: 105, dataSize: 2, dataType: 3, label: "INV primary current (A)" }
-    - { mode: 0, registryID: 0x21, offset: 2, ConversionID: 105, dataSize: 2, dataType: 3, label: "INV secondary current (A)" }
+    - { mode: 1, registryID: 0x21, offset: 0, ConversionID: 105, dataSize: 2, dataType: 3, label: "INV primary current (A)" }
+    - { mode: 1, registryID: 0x21, offset: 2, ConversionID: 105, dataSize: 2, dataType: 3, label: "INV secondary current (A)" }
     - { mode: 1, registryID: 0x21, offset: 4, ConversionID: 105, dataSize: 2, dataType: 1, label: "INV fin temp." }
     - { mode: 0, registryID: 0x21, offset: 6, ConversionID: 105, dataSize: 2, dataType: 1, label: "Fan1 Fin temp." }
     - { mode: 0, registryID: 0x21, offset: 8, ConversionID: 105, dataSize: 2, dataType: 1, label: "Fan2 Fin temp." }
     - { mode: 0, registryID: 0x21, offset: 10, ConversionID: 105, dataSize: 2, dataType: 1, label: "Compressor outlet temperature" }
     - { mode: 0, registryID: 0x00, offset: 0, ConversionID: 995, dataSize: 1, dataType: -1, label: "NextDataGrid 2" }
-    - { mode: 0, registryID: 0x30, offset: 0, ConversionID: 152, dataSize: 1, dataType: -1, label: "INV frequency (rps)" }
+    - { mode: 1, registryID: 0x30, offset: 0, ConversionID: 152, dataSize: 1, dataType: -1, label: "INV frequency (rps)" }
     - { mode: 0, registryID: 0x30, offset: 1, ConversionID: 211, dataSize: 1, dataType: -1, label: "Fan 1 (step) raw" }
     - { mode: 1, registryID: 0x30, offset: 1, ConversionID: 212, dataSize: 1, dataType: -1, label: "Fan 1 (step)", icon: "mdi:fan" }
     - { mode: 1, registryID: 0x30, offset: 2, ConversionID: 212, dataSize: 1, dataType: -1, label: "Fan 2 (step)" }
@@ -232,10 +232,10 @@ daikin_x10a:
     - { mode: 0, registryID: 0x30, offset: 5, ConversionID: 151, dataSize: 2, dataType: -1, label: "Expansion valve 2 (pls)" }
     - { mode: 0, registryID: 0x30, offset: 7, ConversionID: 151, dataSize: 2, dataType: -1, label: "Expansion valve 3 (pls)" }
     - { mode: 0, registryID: 0x30, offset: 9, ConversionID: 151, dataSize: 2, dataType: -1, label: "Expansion valve 4 (pls)" }
-    - { mode: 0, registryID: 0x30, offset: 11, ConversionID: 307, dataSize: 1, dataType: -1, label: "4 Way Valve" }
-    - { mode: 0, registryID: 0x30, offset: 12, ConversionID: 307, dataSize: 1, dataType: -1, label: "Crank case heater" }
+    - { mode: 1, registryID: 0x30, offset: 11, ConversionID: 307, dataSize: 1, dataType: -1, label: "4 Way Valve" }
+    - { mode: 1, registryID: 0x30, offset: 12, ConversionID: 307, dataSize: 1, dataType: -1, label: "Crank case heater" }
     - { mode: 0, registryID: 0x30, offset: 13, ConversionID: 307, dataSize: 1, dataType: -1, label: "Y1S" }
-    - { mode: 0, registryID: 0x30, offset: 13, ConversionID: 306, dataSize: 1, dataType: -1, label: "SV (drain pan heater)" }
+    - { mode: 1, registryID: 0x30, offset: 13, ConversionID: 306, dataSize: 1, dataType: -1, label: "SV (drain pan heater)" }
     - { mode: 0, registryID: 0x30, offset: 13, ConversionID: 305, dataSize: 1, dataType: -1, label: "Y3S" }
     - { mode: 0, registryID: 0x00, offset: 0, ConversionID: 998, dataSize: 1, dataType: -1, label: "In-Out separator" }
     - { mode: 0, registryID: 0xA0, offset: 0, ConversionID: 119, dataSize: 2, dataType: 1, label: "Suction temp" }
@@ -261,8 +261,8 @@ daikin_x10a:
     - { mode: 0, registryID: 0xA1, offset: 0, ConversionID: 119, dataSize: 2, dataType: 1, label: "(Raw data)Water heat exchanger inlet temp." }
     - { mode: 0, registryID: 0xA1, offset: 2, ConversionID: 119, dataSize: 2, dataType: 1, label: "(Raw data)Water heat exchanger outlet temp." }
     - { mode: 0, registryID: 0xA1, offset: 4, ConversionID: 302, dataSize: 1, dataType: -1, label: "Liquid INJ solenoid valve (Y4S)" }
-    - { mode: 0, registryID: 0xA1, offset: 4, ConversionID: 301, dataSize: 1, dataType: -1, label: "Bottom Plate Heater" }
-    - { mode: 0, registryID: 0xA1, offset: 4, ConversionID: 300, dataSize: 1, dataType: -1, label: "PHE Heater" }
+    - { mode: 1, registryID: 0xA1, offset: 4, ConversionID: 301, dataSize: 1, dataType: -1, label: "Bottom Plate Heater" }
+    - { mode: 1, registryID: 0xA1, offset: 4, ConversionID: 300, dataSize: 1, dataType: -1, label: "PHE Heater" }
     - { mode: 0, registryID: 0xA1, offset: 5, ConversionID: 114, dataSize: 2, dataType: 1, label: "Target Discharge Temp." }
     - { mode: 0, registryID: 0xA1, offset: 7, ConversionID: 114, dataSize: 2, dataType: 1, label: "Target port temperature" }
     - { mode: 0, registryID: 0xA1, offset: 9, ConversionID: 305, dataSize: 1, dataType: -1, label: "Monobloc setting" }
@@ -338,17 +338,17 @@ daikin_x10a:
     - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 305, dataSize: 1, dataType: -1, label: "Not in use (0x62 o8 b5)" }
     - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 304, dataSize: 1, dataType: -1, label: "PHE Heater (0x62)" }
     - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 303, dataSize: 1, dataType: -1, label: "Tank preheat ON/OFF" }
-    - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 302, dataSize: 1, dataType: -1, label: "Circulation pump operation" }
+    - { mode: 1, registryID: 0x62, offset: 8, ConversionID: 302, dataSize: 1, dataType: -1, label: "Circulation pump operation" }
     - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 301, dataSize: 1, dataType: -1, label: "Alarm output" }
     - { mode: 0, registryID: 0x62, offset: 8, ConversionID: 300, dataSize: 1, dataType: -1, label: "Space H Operation output" }
-    - { mode: 0, registryID: 0x62, offset: 9, ConversionID: 105, dataSize: 2, dataType: -1, label: "Flow sensor (l/min)" }
+    - { mode: 1, registryID: 0x62, offset: 9, ConversionID: 105, dataSize: 2, dataType: -1, label: "Flow sensor (l/min)" }
     - { mode: 1, registryID: 0x62, offset: 11, ConversionID: 105, dataSize: 1, dataType: 1, label: "Water pressure", unit: "bar", device_class: "pressure" }
     - { mode: 0, registryID: 0x62, offset: 12, ConversionID: 152, dataSize: 1, dataType: -1, label: "Water pump signal (0:max-100:stop)" }
     - { mode: 0, registryID: 0x62, offset: 13, ConversionID: 152, dataSize: 1, dataType: -1, label: "[Future] 3 way Valve Mixing 1" }
     - { mode: 0, registryID: 0x62, offset: 14, ConversionID: 152, dataSize: 1, dataType: -1, label: "[Future] 3 way Valve Mixing 2" }
     - { mode: 1, registryID: 0x62, offset: 15, ConversionID: 105, dataSize: 2, dataType: 2, label: "Refrigerant pressure sensor" }
     - { mode: 0, registryID: 0x62, offset: 15, ConversionID: 405, dataSize: 2, dataType: 1, label: "Pressure sensor(T)" }
-    - { mode: 0, registryID: 0x63, offset: 0, ConversionID: 307, dataSize: 1, dataType: -1, label: "Data Enable/Disable (0x63)" }
+    - { mode: 1, registryID: 0x63, offset: 0, ConversionID: 307, dataSize: 1, dataType: -1, label: "Data Enable/Disable (0x63)" }
     - { mode: 0, registryID: 0x63, offset: 1, ConversionID: 152, dataSize: 1, dataType: -1, label: "Indoor Unit Address (0x63)" }
     - { mode: 0, registryID: 0x63, offset: 2, ConversionID: 215, dataSize: 1, dataType: -1, label: "I/U EEPROM (3rd digit)" }
     - { mode: 0, registryID: 0x63, offset: 3, ConversionID: 215, dataSize: 1, dataType: -1, label: "I/U EEPROM (4th 5th digit)" }
@@ -362,10 +362,12 @@ daikin_x10a:
     - { mode: 0, registryID: 0x63, offset: 12, ConversionID: 301, dataSize: 1, dataType: -1, label: "[RT space thermo ON/OFF] (bit1)" }
     - { mode: 0, registryID: 0x63, offset: 12, ConversionID: 300, dataSize: 1, dataType: -1, label: "[RT space thermo ON/OFF] (bit0)" }
     - { mode: 0, registryID: 0x63, offset: 13, ConversionID: 311, dataSize: 1, dataType: -1, label: "BUH output capacity" }
-    - { mode: 0, registryID: 0x63, offset: 14, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L1" }
-    - { mode: 0, registryID: 0x63, offset: 15, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L2" }
+    # Diagnostic byte only: capacity encoding is not yet verified for this model.
+    - { mode: 1, registryID: 0x63, offset: 13, ConversionID: 152, dataSize: 1, dataType: -1, label: "BUH Capacity Raw" }
+    - { mode: 1, registryID: 0x63, offset: 14, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L1" }
+    - { mode: 1, registryID: 0x63, offset: 15, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L2" }
     - { mode: 0, registryID: 0x63, offset: 16, ConversionID: 307, dataSize: 1, dataType: -1, label: "HP Forced FG" }
-    - { mode: 0, registryID: 0x63, offset: 16, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L3" }
+    - { mode: 1, registryID: 0x63, offset: 16, ConversionID: 161, dataSize: 1, dataType: 3, label: "Current measured by CT sensor of L3" }
     - { mode: 0, registryID: 0x64, offset: 0, ConversionID: 307, dataSize: 1, dataType: -1, label: "Data Enable/Disable (0x64)" }
     - { mode: 0, registryID: 0x64, offset: 1, ConversionID: 152, dataSize: 1, dataType: -1, label: "Indoor Unit Address (0x64)" }
     - { mode: 0, registryID: 0x64, offset: 2, ConversionID: 316, dataSize: 1, dataType: -1, label: "Hybrid Op. Mode" }
