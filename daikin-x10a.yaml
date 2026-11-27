@@ -3,7 +3,7 @@ esphome:
   friendly_name: Heat Pump
   project:
     name: "Dennis3321.DaikinAltermaX10AConnect"
-    version: "1.0.0"
+    version: "1.0.3"
 
 esp32:
   board: m5stack-core-esp32
@@ -47,8 +47,12 @@ external_components:
       path: components
     components: [ daikin_x10a ]
     refresh: 0s
-  - source: github://m5stack/esphome-yaml/components@main
-    components: unit4relay
+  - source:
+      type: git
+      url: https://github.com/m5stack/esphome-yaml
+      ref: main
+      path: components
+    components: [unit4relay]
     refresh: 5min
 
 i2c:
